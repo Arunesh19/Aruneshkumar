@@ -1,0 +1,48 @@
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-primary: #08090d;
+  --bg-secondary: #10121a;
+  --bg-tertiary: #171a24;
+
+  --text-primary: #f5f5f7;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+
+  --accent: #a78bfa;
+  --accent-secondary: #67e8f9;
+
+  --glass-bg: rgba(255, 255, 255, 0.055);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+
+  --button-bg: #f5f5f7;
+  --button-text: #101014;
+
+  --gradient: linear-gradient(120deg, #a78bfa, #67e8f9);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-primary: #f5f6fa;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #eceef5;
+
+  --text-primary: #171923;
+  --text-secondary: #555968;
+  --text-muted: #858998;
+
+  --accent: #7654d6;
+  --accent-secondary: #0891b2;
+
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(30, 35, 55, 0.10);
+  --glass-shadow: 0 12px 40px rgba(30, 35, 55, 0.08);
+
+  --button-bg: #171923;
+  --button-text: #ffffff;
+
+  --gradient: linear-gradient(120deg, #7654d6, #0891b2);
+}

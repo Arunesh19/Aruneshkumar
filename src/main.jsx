@@ -1,0 +1,18 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { ThemeProvider } from "./context/ThemeContext";
+import "./styles/global.css";
+import App from "./App";
+import "./styles/variables.css";
+import "./styles/themes.css";
+import "./styles/glass.css";
+import "./styles/animations.css";
+import "./styles/responsive.css";
+
+createRoot(document.getElementById("root")).render(
+  <StrictMode>
+    <ThemeProvider>
+      <App />
+    </ThemeProvider>
+  </StrictMode>
+);

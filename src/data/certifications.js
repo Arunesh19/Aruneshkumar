@@ -1,7 +1,7 @@
 const certifications = [
   {
     id: 1,
-    title: "DEEP LEARNING",
+    title: "Deep Learning",
     organization: "NPTEL",
     image: "images/certificates/c1.jpg",
   },
@@ -19,8 +19,8 @@ const certifications = [
   },
   {
     id: 4,
-    title: "PC and Networking Hardware",
-    organization: "MEPCO INNOVATIVE FOUNDATION",
+    title: "International Conference - 2025",
+    organization: "ICESM - 2025",
     image: "images/certificates/c4.jpg",
   },
   {
@@ -31,7 +31,7 @@ const certifications = [
   },
   {
     id: 6,
-    title: "PYTHON PROGRAMMING",
+    title: "Python Programming",
     organization: "GUVI",
     image: "images/certificates/c6.jpg",
   },

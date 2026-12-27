@@ -81,10 +81,6 @@ export default function Footer() {
             © {currentYear} {personalInfo.name}. All rights reserved.
           </p>
 
-          <p className="footer-credit">
-            Made with <Heart size={14} /> and React
-          </p>
-
           <a href="#home" className="footer-back-top">
             Back to top <ArrowUp size={15} />
           </a>

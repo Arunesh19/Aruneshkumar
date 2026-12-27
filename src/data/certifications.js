@@ -21,7 +21,7 @@ const certifications = [
     id: 4,
     title: "International Conference - 2025",
     organization: "ICESM - 2025",
-    image: "images/certificates/c4.jpg",
+    image: "images/certificates/c10.jpg",
   },
   {
     id: 5,

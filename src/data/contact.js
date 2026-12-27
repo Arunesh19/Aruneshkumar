@@ -20,7 +20,7 @@ const contactInfo = [
     id: 2,
     label: "Location",
     value: personalInfo.location,
-    href: null,
+    href: "https://www.google.com/maps/search/?api=1&query=12.8992739,77.6367997",
     icon: MapPin,
   },
   {

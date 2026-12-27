@@ -37,7 +37,7 @@ const projects = [
     category: "Professional Project",
     description:
       "Worked on multiple healthcare web applications at Webdack Solutions LLP, contributing to application enhancements, maintenance, issue resolution and feature testing.",
-    image: "/images/projects/p1.png",
+    image: "images/projects/p1.png",
     technologies: [
       { name: "Ruby on Rails", icon: SiRubyonrails },
       { name: "HTML", icon: SiHtml5 },
@@ -67,7 +67,7 @@ const projects = [
     category: "Professional Project",
     description:
       "Contributed to the development and maintenance of a Content Management System (CMS), working on frontend features, content workflows, page configurations and administrative functionalities.",
-    image: "/images/projects/p2.png",
+    image: "images/projects/p2.png",
     technologies: [
       { name: "Angular", icon: SiAngular },
       { name: "JavaScript", icon: SiJavascript },
@@ -101,7 +101,7 @@ const projects = [
     category: "Final Year Project",
     description:
       "Developed an IoT-based monitoring system to monitor water quality in fish farming and soil-based aquaponics. Integrated sensor data with machine learning to classify water conditions as Good, Moderate or Bad.",
-    image: "/images/projects/p3.png",
+    image: "images/projects/p3.png",
     technologies: [
       { name: "Python", icon: FaPython },
       { name: "Machine Learning", icon: Cpu },
@@ -127,7 +127,7 @@ const projects = [
     category: "Academic / Project Work",
     description:
       "Worked on a GPS tracking solution involving GPS data processing, backend integration and a mobile application interface.",
-    image: "/images/projects/p4.png",
+    image: "images/projects/p4.png",
     technologies: [
       { name: "Python", icon: FaPython },
       { name: ".NET", icon: Database },

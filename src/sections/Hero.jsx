@@ -65,7 +65,7 @@ export default function Hero() {
 
           <div className="hero-image-card glass-card">
             <img
-              src={personalInfo.profileImage}
+              src={`${import.meta.env.BASE_URL}${personalInfo.profileImage.replace(/^\/+/, '')}`}
               alt="Portrait of Aruneshkumar"
               className="hero-image"
             />
